@@ -8,33 +8,37 @@ namespace main
 {
     public class opdracht7
     {
-        public void Start() {
-            int highest = 0;
-            int maxNum = 6;
-            int mostRolled = 0;
-            int totalRolls = 1000;
+        public void Start()
+        {
+            int damageChoice;
 
-            int[] numbers = new int[maxNum + 1];
-            Random random = new Random();
+            Console.WriteLine("how much damage you want to deal and repeat. The boss has 100HP (choose 20 or lower)");
+            int.TryParse(Console.ReadLine(), out damageChoice);
 
-            for (int i = 0; i < totalRolls; i++) {
-                int randomNum = random.Next(maxNum + 1);
-
-                numbers[randomNum]++;
+            while (damageChoice > 20 || damageChoice <= 0)
+            {
+                Console.WriteLine("please put a input equal or lower then 20. Or higher then 0 ");
+                int.TryParse(Console.ReadLine(), out damageChoice);
             }
 
-            //showing results
-            for (int i = 1; i <= maxNum; i++) {
-                double percentage = (double)6 / 100 * numbers[i];
-                Console.WriteLine($"numbers {i} appeared {numbers[i]} times ");
-                Console.WriteLine($"Number {i}: {percentage}%");
+            int bossHp = 100;
 
-                if (numbers[i] > highest) {
-                    highest = numbers[i];
-                    mostRolled = i;
+            while (bossHp > 0)
+            {
+                bossHp -= damageChoice;
+
+                if (bossHp < 0)
+                {
+                    bossHp = 0;
+                }
+
+                Console.WriteLine($"the boss has {bossHp}Hp left");
+
+                if (bossHp <= 0)
+                {
+                    Console.WriteLine("the boss has 0 Hp left. You won");
                 }
             }
-            Console.WriteLine($"most roll = {mostRolled}");
         }
     }
 }

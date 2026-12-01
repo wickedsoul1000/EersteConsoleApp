@@ -70,6 +70,7 @@
     <Compile Include="..\opdrachten\opdracht10.cs">
       <Link>opdracht10.cs</Link>
     </Compile>
+    <Compile Include="clickerGame.cs" />
     <Compile Include="Opdrachten\opdracht9.cs" />
     <Compile Include="Opdrachten\opdracht8.cs" />
     <Compile Include="Opdrachten\player.cs" />

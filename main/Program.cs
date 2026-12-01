@@ -21,7 +21,7 @@ namespace main
             //new opdracht9().Start();
             //new opdracht10().Start();
             //new opdracht11().Start();
-            new clickerGame().Start();
+            //new clickerGame().Start();
         }
     }
 }

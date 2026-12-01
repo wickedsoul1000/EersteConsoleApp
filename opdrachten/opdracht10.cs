@@ -19,8 +19,8 @@ namespace main
             {
                 reverse += word[i];
             }
-
-                Console.WriteLine(word.ToLower() == reverse.ToLower() ? $"{word} is a palindroom. In reverse its {reverse}" : $"{word} is not a palindroom. in reverse its {reverse}");
+            reverse = char.ToUpper(reverse[0]) + reverse.Substring(1).ToLower();
+            Console.WriteLine(word.ToLower() == reverse.ToLower() ? $"{word} is a palindroom. In reverse its {reverse}" : $"{word} is not a palindroom. in reverse its {reverse}");
         }
         }
     }

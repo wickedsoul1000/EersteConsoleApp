@@ -16,10 +16,10 @@ namespace main
             //new opdracht4().Start();
             //new opdracht5().Start();
             //new opdracht6().Start();
-            new opdracht7().Start();
+            //new opdracht7().Start();
             //new opdracht8().Start();
             //new opdracht9().Start();
-            //new opdracht10().Start();
+            new opdracht10().Start();
             //new opdracht11().Start();
         }
     }

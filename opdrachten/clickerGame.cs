@@ -10,6 +10,8 @@ namespace main
     internal class clickerGame
     {
         int counter;
+        int tries;
+        bool endProgram = false;
         public void Start()
         {
             Console.WriteLine("type 'start' to start the clicker game");
@@ -19,6 +21,10 @@ namespace main
             {
                 Console.WriteLine("funny are we? now please type start");
                 start = Console.ReadLine().ToLower();
+                
+                if (endProgram) {
+                    break;
+                }
             }
 
             if (start == "start")

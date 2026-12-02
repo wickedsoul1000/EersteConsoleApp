@@ -1,4 +1,4 @@
-﻿using System;
+﻿  using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -50,7 +50,7 @@ namespace main
                 {
                     Console.WriteLine($"game is over your score: {counter}. a bit low try harder next time");
                 }
-                else if (counter > 20 && counter != 50)
+                else if (counter > 20 && counter <= 50)
                 {
                     Console.WriteLine($"game is over your score: {counter}. great job");
                 }
